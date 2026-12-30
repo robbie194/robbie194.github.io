@@ -10,6 +10,10 @@
   url: https://www.advancedphotonics.org/
   color: "#7a2e8f"
 
+"LPR":
+  url: https://onlinelibrary.wiley.com/journal/18638899
+  color: "#00796b"
+
 "npj Digit. Med.":
   url: https://www.nature.com/npjdigitalmed/
   color: "#e64b35"
